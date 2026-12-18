@@ -1,0 +1,11 @@
+ultralytics>=8.4      # YOLO26, ByteTrack; AGPL-3.0
+torch>=2.2
+torchvision
+opencv-python
+onnx
+onnxslim
+onnxruntime           # onnxruntime-gpu на CUDA машина
+lap                   # за tracker-а (Ultralytics го слага и сам)
+pandas
+matplotlib
+pytest

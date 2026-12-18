@@ -1,0 +1,7 @@
+Copyright (c) 2026 Luchezar
+
+This project is licensed under the GNU Affero General Public License v3.0,
+because it builds on Ultralytics YOLO (AGPL-3.0).
+Full text: https://www.gnu.org/licenses/agpl-3.0.txt
+
+The KITTI dataset used for fine-tuning is licensed CC BY-NC-SA 3.0 (non-commercial).
